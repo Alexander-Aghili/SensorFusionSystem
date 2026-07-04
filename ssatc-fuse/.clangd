@@ -1,0 +1,4 @@
+CompileFlags:
+  Add:
+    - -I/home/alexsky2/Projects/SensorFusion/ssatc/ssatc-fuse/include
+    - -std=c17

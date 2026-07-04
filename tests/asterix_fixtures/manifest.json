@@ -1,0 +1,1693 @@
+[
+ {
+  "file": "cat048_ssr_typical.bin",
+  "category": 48,
+  "build": [
+   {
+    "sic": 1,
+    "time_of_day": 43200.0,
+    "report_type": 2,
+    "range_nm": 54.25,
+    "azimuth_deg": 123.046875,
+    "mode_3a": "4271",
+    "flight_level": 350.0
+   }
+  ],
+  "decoded": [
+   {
+    "I010": {
+     "SAC": 25,
+     "SIC": 1
+    },
+    "I140": {
+     "ToD": 43200.0
+    },
+    "I020": {
+     "TYP": 2,
+     "SIM": 0,
+     "SPI": 0,
+     "RAB": 0
+    },
+    "I040": {
+     "RHO": 54.25,
+     "THETA": 123.046875
+    },
+    "I070": {
+     "V": 0,
+     "G": 0,
+     "L": 0,
+     "Mode3A": "4271"
+    },
+    "I090": {
+     "V": 0,
+     "G": 0,
+     "FL": 350.0
+    }
+   }
+  ]
+ },
+ {
+  "file": "cat048_psr_only.bin",
+  "category": 48,
+  "build": [
+   {
+    "sic": 2,
+    "time_of_day": 30612.5,
+    "report_type": 1,
+    "range_nm": 12.5,
+    "azimuth_deg": 270.0
+   }
+  ],
+  "decoded": [
+   {
+    "I010": {
+     "SAC": 25,
+     "SIC": 2
+    },
+    "I140": {
+     "ToD": 30612.5
+    },
+    "I020": {
+     "TYP": 1,
+     "SIM": 0,
+     "SPI": 0,
+     "RAB": 0
+    },
+    "I040": {
+     "RHO": 12.5,
+     "THETA": 270.0
+    }
+   }
+  ]
+ },
+ {
+  "file": "cat048_combined_ssr_psr.bin",
+  "category": 48,
+  "build": [
+   {
+    "sic": 3,
+    "time_of_day": 60000.25,
+    "report_type": 3,
+    "range_nm": 88.00390625,
+    "azimuth_deg": 45.0,
+    "mode_3a": "2000",
+    "flight_level": 105.25
+   }
+  ],
+  "decoded": [
+   {
+    "I010": {
+     "SAC": 25,
+     "SIC": 3
+    },
+    "I140": {
+     "ToD": 60000.25
+    },
+    "I020": {
+     "TYP": 3,
+     "SIM": 0,
+     "SPI": 0,
+     "RAB": 0
+    },
+    "I040": {
+     "RHO": 88.00390625,
+     "THETA": 45.0
+    },
+    "I070": {
+     "V": 0,
+     "G": 0,
+     "L": 0,
+     "Mode3A": "2000"
+    },
+    "I090": {
+     "V": 0,
+     "G": 0,
+     "FL": 105.25
+    }
+   }
+  ]
+ },
+ {
+  "file": "cat048_modes_rollcall.bin",
+  "category": 48,
+  "build": [
+   {
+    "sic": 4,
+    "time_of_day": 27354.6015625,
+    "report_type": 5,
+    "range_nm": 197.68359375,
+    "azimuth_deg": 340.13671875,
+    "mode_3a": "1000",
+    "flight_level": 330.0,
+    "aircraft_address": "3C660C",
+    "callsign": "DLH65A"
+   }
+  ],
+  "decoded": [
+   {
+    "I010": {
+     "SAC": 25,
+     "SIC": 4
+    },
+    "I140": {
+     "ToD": 27354.6015625
+    },
+    "I020": {
+     "TYP": 5,
+     "SIM": 0,
+     "SPI": 0,
+     "RAB": 0
+    },
+    "I040": {
+     "RHO": 197.68359375,
+     "THETA": 340.13671875
+    },
+    "I070": {
+     "V": 0,
+     "G": 0,
+     "L": 0,
+     "Mode3A": "1000"
+    },
+    "I090": {
+     "V": 0,
+     "G": 0,
+     "FL": 330.0
+    },
+    "I220": {
+     "ACAddr": "3C660C"
+    },
+    "I240": {
+     "TId": "DLH65A  "
+    }
+   }
+  ]
+ },
+ {
+  "file": "cat048_modes_rollcall_psr.bin",
+  "category": 48,
+  "build": [
+   {
+    "sic": 5,
+    "time_of_day": 71999.9921875,
+    "report_type": 7,
+    "range_nm": 30.125,
+    "azimuth_deg": 9.99755859375,
+    "mode_3a": "6543",
+    "flight_level": 41.75,
+    "aircraft_address": "A1B2C3",
+    "callsign": "UAL123"
+   }
+  ],
+  "decoded": [
+   {
+    "I010": {
+     "SAC": 25,
+     "SIC": 5
+    },
+    "I140": {
+     "ToD": 71999.9921875
+    },
+    "I020": {
+     "TYP": 7,
+     "SIM": 0,
+     "SPI": 0,
+     "RAB": 0
+    },
+    "I040": {
+     "RHO": 30.125,
+     "THETA": 9.99755859375
+    },
+    "I070": {
+     "V": 0,
+     "G": 0,
+     "L": 0,
+     "Mode3A": "6543"
+    },
+    "I090": {
+     "V": 0,
+     "G": 0,
+     "FL": 41.75
+    },
+    "I220": {
+     "ACAddr": "A1B2C3"
+    },
+    "I240": {
+     "TId": "UAL123  "
+    }
+   }
+  ]
+ },
+ {
+  "file": "cat048_min_range_north.bin",
+  "category": 48,
+  "build": [
+   {
+    "sic": 6,
+    "time_of_day": 1.0,
+    "report_type": 1,
+    "range_nm": 0.0,
+    "azimuth_deg": 0.0
+   }
+  ],
+  "decoded": [
+   {
+    "I010": {
+     "SAC": 25,
+     "SIC": 6
+    },
+    "I140": {
+     "ToD": 1.0
+    },
+    "I020": {
+     "TYP": 1,
+     "SIM": 0,
+     "SPI": 0,
+     "RAB": 0
+    },
+    "I040": {
+     "RHO": 0.0,
+     "THETA": 0.0
+    }
+   }
+  ]
+ },
+ {
+  "file": "cat048_max_range_max_azimuth.bin",
+  "category": 48,
+  "build": [
+   {
+    "sic": 7,
+    "time_of_day": 2.0,
+    "report_type": 1,
+    "range_nm": 255.99609375,
+    "azimuth_deg": 359.9945068359375
+   }
+  ],
+  "decoded": [
+   {
+    "I010": {
+     "SAC": 25,
+     "SIC": 7
+    },
+    "I140": {
+     "ToD": 2.0
+    },
+    "I020": {
+     "TYP": 1,
+     "SIM": 0,
+     "SPI": 0,
+     "RAB": 0
+    },
+    "I040": {
+     "RHO": 255.99609375,
+     "THETA": 359.9945068359375
+    }
+   }
+  ]
+ },
+ {
+  "file": "cat048_negative_flight_level.bin",
+  "category": 48,
+  "build": [
+   {
+    "sic": 8,
+    "time_of_day": 3.5,
+    "report_type": 2,
+    "range_nm": 5.0,
+    "azimuth_deg": 180.0,
+    "mode_3a": "0400",
+    "flight_level": -4.0
+   }
+  ],
+  "decoded": [
+   {
+    "I010": {
+     "SAC": 25,
+     "SIC": 8
+    },
+    "I140": {
+     "ToD": 3.5
+    },
+    "I020": {
+     "TYP": 2,
+     "SIM": 0,
+     "SPI": 0,
+     "RAB": 0
+    },
+    "I040": {
+     "RHO": 5.0,
+     "THETA": 180.0
+    },
+    "I070": {
+     "V": 0,
+     "G": 0,
+     "L": 0,
+     "Mode3A": "0400"
+    },
+    "I090": {
+     "V": 0,
+     "G": 0,
+     "FL": -4.0
+    }
+   }
+  ]
+ },
+ {
+  "file": "cat048_mode3a_0000.bin",
+  "category": 48,
+  "build": [
+   {
+    "sic": 9,
+    "time_of_day": 4.0,
+    "report_type": 2,
+    "range_nm": 10.0,
+    "azimuth_deg": 90.0,
+    "mode_3a": "0000",
+    "flight_level": 50.0
+   }
+  ],
+  "decoded": [
+   {
+    "I010": {
+     "SAC": 25,
+     "SIC": 9
+    },
+    "I140": {
+     "ToD": 4.0
+    },
+    "I020": {
+     "TYP": 2,
+     "SIM": 0,
+     "SPI": 0,
+     "RAB": 0
+    },
+    "I040": {
+     "RHO": 10.0,
+     "THETA": 90.0
+    },
+    "I070": {
+     "V": 0,
+     "G": 0,
+     "L": 0,
+     "Mode3A": "0000"
+    },
+    "I090": {
+     "V": 0,
+     "G": 0,
+     "FL": 50.0
+    }
+   }
+  ]
+ },
+ {
+  "file": "cat048_mode3a_7777_garbled.bin",
+  "category": 48,
+  "build": [
+   {
+    "sic": 10,
+    "time_of_day": 5.0,
+    "report_type": 2,
+    "range_nm": 20.0,
+    "azimuth_deg": 135.0,
+    "mode_3a": "7777",
+    "mode_3a_garbled": true,
+    "mode_3a_validated": false,
+    "flight_level": 60.0
+   }
+  ],
+  "decoded": [
+   {
+    "I010": {
+     "SAC": 25,
+     "SIC": 10
+    },
+    "I140": {
+     "ToD": 5.0
+    },
+    "I020": {
+     "TYP": 2,
+     "SIM": 0,
+     "SPI": 0,
+     "RAB": 0
+    },
+    "I040": {
+     "RHO": 20.0,
+     "THETA": 135.0
+    },
+    "I070": {
+     "V": 1,
+     "G": 1,
+     "L": 0,
+     "Mode3A": "7777"
+    },
+    "I090": {
+     "V": 0,
+     "G": 0,
+     "FL": 60.0
+    }
+   }
+  ]
+ },
+ {
+  "file": "cat048_spi.bin",
+  "category": 48,
+  "build": [
+   {
+    "sic": 11,
+    "time_of_day": 6.0,
+    "report_type": 3,
+    "spi": true,
+    "range_nm": 42.0,
+    "azimuth_deg": 315.0,
+    "mode_3a": "7700",
+    "flight_level": 250.0
+   }
+  ],
+  "decoded": [
+   {
+    "I010": {
+     "SAC": 25,
+     "SIC": 11
+    },
+    "I140": {
+     "ToD": 6.0
+    },
+    "I020": {
+     "TYP": 3,
+     "SIM": 0,
+     "SPI": 1,
+     "RAB": 0
+    },
+    "I040": {
+     "RHO": 42.0,
+     "THETA": 315.0
+    },
+    "I070": {
+     "V": 0,
+     "G": 0,
+     "L": 0,
+     "Mode3A": "7700"
+    },
+    "I090": {
+     "V": 0,
+     "G": 0,
+     "FL": 250.0
+    }
+   }
+  ]
+ },
+ {
+  "file": "cat048_simulated_fixed_transponder.bin",
+  "category": 48,
+  "build": [
+   {
+    "sic": 12,
+    "time_of_day": 7.0,
+    "report_type": 2,
+    "simulated": true,
+    "fixed_transponder": true,
+    "range_nm": 0.5,
+    "azimuth_deg": 22.5,
+    "mode_3a": "1200",
+    "flight_level": 0.0
+   }
+  ],
+  "decoded": [
+   {
+    "I010": {
+     "SAC": 25,
+     "SIC": 12
+    },
+    "I140": {
+     "ToD": 7.0
+    },
+    "I020": {
+     "TYP": 2,
+     "SIM": 1,
+     "SPI": 0,
+     "RAB": 1
+    },
+    "I040": {
+     "RHO": 0.5,
+     "THETA": 22.5
+    },
+    "I070": {
+     "V": 0,
+     "G": 0,
+     "L": 0,
+     "Mode3A": "1200"
+    },
+    "I090": {
+     "V": 0,
+     "G": 0,
+     "FL": 0.0
+    }
+   }
+  ]
+ },
+ {
+  "file": "cat048_midnight.bin",
+  "category": 48,
+  "build": [
+   {
+    "sic": 1,
+    "time_of_day": 0.0,
+    "report_type": 2,
+    "range_nm": 100.0,
+    "azimuth_deg": 200.0,
+    "mode_3a": "3421",
+    "flight_level": 390.0
+   }
+  ],
+  "decoded": [
+   {
+    "I010": {
+     "SAC": 25,
+     "SIC": 1
+    },
+    "I140": {
+     "ToD": 0.0
+    },
+    "I020": {
+     "TYP": 2,
+     "SIM": 0,
+     "SPI": 0,
+     "RAB": 0
+    },
+    "I040": {
+     "RHO": 100.0,
+     "THETA": 200.0006103515625
+    },
+    "I070": {
+     "V": 0,
+     "G": 0,
+     "L": 0,
+     "Mode3A": "3421"
+    },
+    "I090": {
+     "V": 0,
+     "G": 0,
+     "FL": 390.0
+    }
+   }
+  ]
+ },
+ {
+  "file": "cat048_tod_max.bin",
+  "category": 48,
+  "build": [
+   {
+    "sic": 2,
+    "time_of_day": 86399.9921875,
+    "report_type": 2,
+    "range_nm": 150.00390625,
+    "azimuth_deg": 359.0,
+    "mode_3a": "5601",
+    "flight_level": 410.0
+   }
+  ],
+  "decoded": [
+   {
+    "I010": {
+     "SAC": 25,
+     "SIC": 2
+    },
+    "I140": {
+     "ToD": 86399.9921875
+    },
+    "I020": {
+     "TYP": 2,
+     "SIM": 0,
+     "SPI": 0,
+     "RAB": 0
+    },
+    "I040": {
+     "RHO": 150.00390625,
+     "THETA": 359.000244140625
+    },
+    "I070": {
+     "V": 0,
+     "G": 0,
+     "L": 0,
+     "Mode3A": "5601"
+    },
+    "I090": {
+     "V": 0,
+     "G": 0,
+     "FL": 410.0
+    }
+   }
+  ]
+ },
+ {
+  "file": "cat048_callsign_alphanumeric.bin",
+  "category": 48,
+  "build": [
+   {
+    "sic": 3,
+    "time_of_day": 50000.0,
+    "report_type": 5,
+    "range_nm": 75.25,
+    "azimuth_deg": 60.001611328125,
+    "mode_3a": "2345",
+    "flight_level": 180.0,
+    "aircraft_address": "AD86E1",
+    "callsign": "N123AB"
+   }
+  ],
+  "decoded": [
+   {
+    "I010": {
+     "SAC": 25,
+     "SIC": 3
+    },
+    "I140": {
+     "ToD": 50000.0
+    },
+    "I020": {
+     "TYP": 5,
+     "SIM": 0,
+     "SPI": 0,
+     "RAB": 0
+    },
+    "I040": {
+     "RHO": 75.25,
+     "THETA": 60.0018310546875
+    },
+    "I070": {
+     "V": 0,
+     "G": 0,
+     "L": 0,
+     "Mode3A": "2345"
+    },
+    "I090": {
+     "V": 0,
+     "G": 0,
+     "FL": 180.0
+    },
+    "I220": {
+     "ACAddr": "AD86E1"
+    },
+    "I240": {
+     "TId": "N123AB  "
+    }
+   }
+  ]
+ },
+ {
+  "file": "cat048_quarter_flight_level.bin",
+  "category": 48,
+  "build": [
+   {
+    "sic": 4,
+    "time_of_day": 12345.6796875,
+    "report_type": 3,
+    "range_nm": 33.33203125,
+    "azimuth_deg": 300.0,
+    "mode_3a": "4444",
+    "flight_level": 100.25
+   }
+  ],
+  "decoded": [
+   {
+    "I010": {
+     "SAC": 25,
+     "SIC": 4
+    },
+    "I140": {
+     "ToD": 12345.6796875
+    },
+    "I020": {
+     "TYP": 3,
+     "SIM": 0,
+     "SPI": 0,
+     "RAB": 0
+    },
+    "I040": {
+     "RHO": 33.33203125,
+     "THETA": 299.9981689453125
+    },
+    "I070": {
+     "V": 0,
+     "G": 0,
+     "L": 0,
+     "Mode3A": "4444"
+    },
+    "I090": {
+     "V": 0,
+     "G": 0,
+     "FL": 100.25
+    }
+   }
+  ]
+ },
+ {
+  "file": "cat048_multi_record_block.bin",
+  "category": 48,
+  "build": [
+   {
+    "sic": 5,
+    "time_of_day": 40000.0,
+    "report_type": 1,
+    "range_nm": 15.0,
+    "azimuth_deg": 10.0009765625
+   },
+   {
+    "sic": 5,
+    "time_of_day": 40000.0078125,
+    "report_type": 2,
+    "range_nm": 95.5,
+    "azimuth_deg": 190.001220703125,
+    "mode_3a": "1357",
+    "flight_level": 240.0
+   }
+  ],
+  "decoded": [
+   {
+    "I010": {
+     "SAC": 25,
+     "SIC": 5
+    },
+    "I140": {
+     "ToD": 40000.0
+    },
+    "I020": {
+     "TYP": 1,
+     "SIM": 0,
+     "SPI": 0,
+     "RAB": 0
+    },
+    "I040": {
+     "RHO": 15.0,
+     "THETA": 10.0030517578125
+    }
+   },
+   {
+    "I010": {
+     "SAC": 25,
+     "SIC": 5
+    },
+    "I140": {
+     "ToD": 40000.0078125
+    },
+    "I020": {
+     "TYP": 2,
+     "SIM": 0,
+     "SPI": 0,
+     "RAB": 0
+    },
+    "I040": {
+     "RHO": 95.5,
+     "THETA": 190.0030517578125
+    },
+    "I070": {
+     "V": 0,
+     "G": 0,
+     "L": 0,
+     "Mode3A": "1357"
+    },
+    "I090": {
+     "V": 0,
+     "G": 0,
+     "FL": 240.0
+    }
+   }
+  ]
+ },
+ {
+  "file": "cat062_typical.bin",
+  "category": 62,
+  "build": [
+   {
+    "service_id": 1,
+    "track_number": 1234,
+    "time_of_day": 43200.0,
+    "latitude": 37.61888885498047,
+    "longitude": -122.375,
+    "x": 12345.5,
+    "y": -6789.0,
+    "vx": 200.25,
+    "vy": -145.5,
+    "mode_3a": "4271",
+    "callsign": "UAL123",
+    "measured_flight_level": 350.0,
+    "barometric_altitude_fl": 350.0,
+    "rocd_fpm": 0.0
+   }
+  ],
+  "decoded": [
+   {
+    "I010": {
+     "SAC": 25,
+     "SIC": 100
+    },
+    "I015": {
+     "SID": 1
+    },
+    "I070": {
+     "ToT": 43200.0
+    },
+    "I105": {
+     "Lat": 37.61888802051544,
+     "Lon": -122.3749977350235
+    },
+    "I100": {
+     "X": 12345.5,
+     "Y": -6789.0
+    },
+    "I185": {
+     "Vx": 200.25,
+     "Vy": -145.5
+    },
+    "I040": {
+     "TrkN": 1234
+    },
+    "I080": {
+     "MON": 0,
+     "SPI": 0,
+     "MRH": 0,
+     "SRC": 0,
+     "CNF": 0
+    },
+    "I060": {
+     "V": 0,
+     "G": 0,
+     "CH": 0,
+     "Mode3A": "4271"
+    },
+    "I245": {
+     "STI": 0,
+     "TId": "UAL123  "
+    },
+    "I136": {
+     "MFL": 35000.0
+    },
+    "I135": {
+     "QNH": 0,
+     "CTBA": 35000.0
+    },
+    "I220": {
+     "RoC": 0.0
+    }
+   }
+  ]
+ },
+ {
+  "file": "cat062_southwest_hemisphere.bin",
+  "category": 62,
+  "build": [
+   {
+    "service_id": 1,
+    "track_number": 42,
+    "time_of_day": 100.0,
+    "latitude": -33.86249542236328,
+    "longitude": -151.20001220703125,
+    "x": -250000.0,
+    "y": -100000.5,
+    "vx": -50.0,
+    "vy": -75.25,
+    "mode_3a": "3000",
+    "callsign": "QFA1",
+    "measured_flight_level": 120.0,
+    "barometric_altitude_fl": 120.0,
+    "rocd_fpm": 1600.0
+   }
+  ],
+  "decoded": [
+   {
+    "I010": {
+     "SAC": 25,
+     "SIC": 100
+    },
+    "I015": {
+     "SID": 1
+    },
+    "I070": {
+     "ToT": 100.0
+    },
+    "I105": {
+     "Lat": -33.862497210502625,
+     "Lon": -151.20001137256622
+    },
+    "I100": {
+     "X": -250000.0,
+     "Y": -100000.5
+    },
+    "I185": {
+     "Vx": -50.0,
+     "Vy": -75.25
+    },
+    "I040": {
+     "TrkN": 42
+    },
+    "I080": {
+     "MON": 0,
+     "SPI": 0,
+     "MRH": 0,
+     "SRC": 0,
+     "CNF": 0
+    },
+    "I060": {
+     "V": 0,
+     "G": 0,
+     "CH": 0,
+     "Mode3A": "3000"
+    },
+    "I245": {
+     "STI": 0,
+     "TId": "QFA1    "
+    },
+    "I136": {
+     "MFL": 12000.0
+    },
+    "I135": {
+     "QNH": 0,
+     "CTBA": 12000.0
+    },
+    "I220": {
+     "RoC": 1600.0
+    }
+   }
+  ]
+ },
+ {
+  "file": "cat062_origin.bin",
+  "category": 62,
+  "build": [
+   {
+    "service_id": 2,
+    "track_number": 0,
+    "time_of_day": 0.0,
+    "latitude": 0.0,
+    "longitude": 0.0,
+    "x": 0.0,
+    "y": 0.0,
+    "vx": 0.0,
+    "vy": 0.0
+   }
+  ],
+  "decoded": [
+   {
+    "I010": {
+     "SAC": 25,
+     "SIC": 100
+    },
+    "I015": {
+     "SID": 2
+    },
+    "I070": {
+     "ToT": 0.0
+    },
+    "I105": {
+     "Lat": 0.0,
+     "Lon": 0.0
+    },
+    "I100": {
+     "X": 0.0,
+     "Y": 0.0
+    },
+    "I185": {
+     "Vx": 0.0,
+     "Vy": 0.0
+    },
+    "I040": {
+     "TrkN": 0
+    },
+    "I080": {
+     "MON": 0,
+     "SPI": 0,
+     "MRH": 0,
+     "SRC": 0,
+     "CNF": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "cat062_climb.bin",
+  "category": 62,
+  "build": [
+   {
+    "service_id": 1,
+    "track_number": 77,
+    "time_of_day": 3661.5,
+    "latitude": 38.5,
+    "longitude": -121.4998626708984,
+    "x": 55000.0,
+    "y": 82000.5,
+    "vx": 120.75,
+    "vy": 95.0,
+    "mode_3a": "2101",
+    "measured_flight_level": 183.25,
+    "barometric_altitude_fl": 183.25,
+    "rocd_fpm": 2500.0
+   }
+  ],
+  "decoded": [
+   {
+    "I010": {
+     "SAC": 25,
+     "SIC": 100
+    },
+    "I015": {
+     "SID": 1
+    },
+    "I070": {
+     "ToT": 3661.5
+    },
+    "I105": {
+     "Lat": 38.499999046325684,
+     "Lon": -121.49986267089844
+    },
+    "I100": {
+     "X": 55000.0,
+     "Y": 82000.5
+    },
+    "I185": {
+     "Vx": 120.75,
+     "Vy": 95.0
+    },
+    "I040": {
+     "TrkN": 77
+    },
+    "I080": {
+     "MON": 0,
+     "SPI": 0,
+     "MRH": 0,
+     "SRC": 0,
+     "CNF": 0
+    },
+    "I060": {
+     "V": 0,
+     "G": 0,
+     "CH": 0,
+     "Mode3A": "2101"
+    },
+    "I136": {
+     "MFL": 18325.0
+    },
+    "I135": {
+     "QNH": 0,
+     "CTBA": 18325.0
+    },
+    "I220": {
+     "RoC": 2500.0
+    }
+   }
+  ]
+ },
+ {
+  "file": "cat062_descent.bin",
+  "category": 62,
+  "build": [
+   {
+    "service_id": 1,
+    "track_number": 78,
+    "time_of_day": 3662.0,
+    "latitude": 37.0001068115234,
+    "longitude": -120.9999084472656,
+    "x": -15000.5,
+    "y": 30000.0,
+    "vx": -90.25,
+    "vy": 10.5,
+    "mode_3a": "2102",
+    "measured_flight_level": 90.0,
+    "barometric_altitude_fl": 90.0,
+    "rocd_fpm": -800.0
+   }
+  ],
+  "decoded": [
+   {
+    "I010": {
+     "SAC": 25,
+     "SIC": 100
+    },
+    "I015": {
+     "SID": 1
+    },
+    "I070": {
+     "ToT": 3662.0
+    },
+    "I105": {
+     "Lat": 37.000107765197754,
+     "Lon": -120.99990963935852
+    },
+    "I100": {
+     "X": -15000.5,
+     "Y": 30000.0
+    },
+    "I185": {
+     "Vx": -90.25,
+     "Vy": 10.5
+    },
+    "I040": {
+     "TrkN": 78
+    },
+    "I080": {
+     "MON": 0,
+     "SPI": 0,
+     "MRH": 0,
+     "SRC": 0,
+     "CNF": 0
+    },
+    "I060": {
+     "V": 0,
+     "G": 0,
+     "CH": 0,
+     "Mode3A": "2102"
+    },
+    "I136": {
+     "MFL": 9000.0
+    },
+    "I135": {
+     "QNH": 0,
+     "CTBA": 9000.0
+    },
+    "I220": {
+     "RoC": -800.0
+    }
+   }
+  ]
+ },
+ {
+  "file": "cat062_track_number_max_tentative.bin",
+  "category": 62,
+  "build": [
+   {
+    "service_id": 1,
+    "track_number": 65535,
+    "time_of_day": 500.0,
+    "latitude": 36.5,
+    "longitude": -122.0,
+    "confirmed": false,
+    "x": 90000.0,
+    "y": -90000.0,
+    "vx": 250.0,
+    "vy": 250.0
+   }
+  ],
+  "decoded": [
+   {
+    "I010": {
+     "SAC": 25,
+     "SIC": 100
+    },
+    "I015": {
+     "SID": 1
+    },
+    "I070": {
+     "ToT": 500.0
+    },
+    "I105": {
+     "Lat": 36.49999916553497,
+     "Lon": -121.99999809265137
+    },
+    "I100": {
+     "X": 90000.0,
+     "Y": -90000.0
+    },
+    "I185": {
+     "Vx": 250.0,
+     "Vy": 250.0
+    },
+    "I040": {
+     "TrkN": 65535
+    },
+    "I080": {
+     "MON": 0,
+     "SPI": 0,
+     "MRH": 0,
+     "SRC": 0,
+     "CNF": 1
+    }
+   }
+  ]
+ },
+ {
+  "file": "cat062_negative_flight_level.bin",
+  "category": 62,
+  "build": [
+   {
+    "service_id": 1,
+    "track_number": 300,
+    "time_of_day": 600.0,
+    "latitude": 36.0,
+    "longitude": -121.5,
+    "x": 1000.0,
+    "y": 2000.0,
+    "vx": 45.5,
+    "vy": -45.5,
+    "mode_3a": "0207",
+    "measured_flight_level": -10.0,
+    "barometric_altitude_fl": -10.0,
+    "qnh_corrected": true,
+    "rocd_fpm": -500.0
+   }
+  ],
+  "decoded": [
+   {
+    "I010": {
+     "SAC": 25,
+     "SIC": 100
+    },
+    "I015": {
+     "SID": 1
+    },
+    "I070": {
+     "ToT": 600.0
+    },
+    "I105": {
+     "Lat": 35.99999785423279,
+     "Lon": -121.50000214576721
+    },
+    "I100": {
+     "X": 1000.0,
+     "Y": 2000.0
+    },
+    "I185": {
+     "Vx": 45.5,
+     "Vy": -45.5
+    },
+    "I040": {
+     "TrkN": 300
+    },
+    "I080": {
+     "MON": 0,
+     "SPI": 0,
+     "MRH": 0,
+     "SRC": 0,
+     "CNF": 0
+    },
+    "I060": {
+     "V": 0,
+     "G": 0,
+     "CH": 0,
+     "Mode3A": "0207"
+    },
+    "I136": {
+     "MFL": -1000.0
+    },
+    "I135": {
+     "QNH": 1,
+     "CTBA": -1000.0
+    },
+    "I220": {
+     "RoC": -500.0
+    }
+   }
+  ]
+ },
+ {
+  "file": "cat062_garbled_changed_mode3a.bin",
+  "category": 62,
+  "build": [
+   {
+    "service_id": 1,
+    "track_number": 301,
+    "time_of_day": 700.0,
+    "latitude": 38.0,
+    "longitude": -122.5,
+    "x": -40000.0,
+    "y": 60000.0,
+    "vx": 10.0,
+    "vy": 20.0,
+    "mode_3a": "7600",
+    "mode_3a_validated": false,
+    "mode_3a_garbled": true,
+    "mode_3a_changed": true
+   }
+  ],
+  "decoded": [
+   {
+    "I010": {
+     "SAC": 25,
+     "SIC": 100
+    },
+    "I015": {
+     "SID": 1
+    },
+    "I070": {
+     "ToT": 700.0
+    },
+    "I105": {
+     "Lat": 37.9999977350235,
+     "Lon": -122.49999940395355
+    },
+    "I100": {
+     "X": -40000.0,
+     "Y": 60000.0
+    },
+    "I185": {
+     "Vx": 10.0,
+     "Vy": 20.0
+    },
+    "I040": {
+     "TrkN": 301
+    },
+    "I080": {
+     "MON": 0,
+     "SPI": 0,
+     "MRH": 0,
+     "SRC": 0,
+     "CNF": 0
+    },
+    "I060": {
+     "V": 1,
+     "G": 1,
+     "CH": 1,
+     "Mode3A": "7600"
+    }
+   }
+  ]
+ },
+ {
+  "file": "cat062_midnight.bin",
+  "category": 62,
+  "build": [
+   {
+    "service_id": 3,
+    "track_number": 500,
+    "time_of_day": 0.0,
+    "latitude": 39.0,
+    "longitude": -123.0,
+    "x": 150000.0,
+    "y": 150000.0,
+    "vx": -200.0,
+    "vy": 200.0,
+    "mode_3a": "1200",
+    "callsign": "N9876Q",
+    "measured_flight_level": 45.0,
+    "barometric_altitude_fl": 45.0,
+    "rocd_fpm": 0.0
+   }
+  ],
+  "decoded": [
+   {
+    "I010": {
+     "SAC": 25,
+     "SIC": 100
+    },
+    "I015": {
+     "SID": 3
+    },
+    "I070": {
+     "ToT": 0.0
+    },
+    "I105": {
+     "Lat": 39.00000035762787,
+     "Lon": -123.00000071525574
+    },
+    "I100": {
+     "X": 150000.0,
+     "Y": 150000.0
+    },
+    "I185": {
+     "Vx": -200.0,
+     "Vy": 200.0
+    },
+    "I040": {
+     "TrkN": 500
+    },
+    "I080": {
+     "MON": 0,
+     "SPI": 0,
+     "MRH": 0,
+     "SRC": 0,
+     "CNF": 0
+    },
+    "I060": {
+     "V": 0,
+     "G": 0,
+     "CH": 0,
+     "Mode3A": "1200"
+    },
+    "I245": {
+     "STI": 0,
+     "TId": "N9876Q  "
+    },
+    "I136": {
+     "MFL": 4500.0
+    },
+    "I135": {
+     "QNH": 0,
+     "CTBA": 4500.0
+    },
+    "I220": {
+     "RoC": 0.0
+    }
+   }
+  ]
+ },
+ {
+  "file": "cat062_coasting_primary_only.bin",
+  "category": 62,
+  "build": [
+   {
+    "service_id": 1,
+    "track_number": 999,
+    "time_of_day": 800.0,
+    "latitude": 37.25,
+    "longitude": -122.25,
+    "monosensor": true,
+    "x": 5000.0,
+    "y": -5000.0,
+    "vx": 60.0,
+    "vy": 60.0
+   }
+  ],
+  "decoded": [
+   {
+    "I010": {
+     "SAC": 25,
+     "SIC": 100
+    },
+    "I015": {
+     "SID": 1
+    },
+    "I070": {
+     "ToT": 800.0
+    },
+    "I105": {
+     "Lat": 37.249998450279236,
+     "Lon": -122.25000143051147
+    },
+    "I100": {
+     "X": 5000.0,
+     "Y": -5000.0
+    },
+    "I185": {
+     "Vx": 60.0,
+     "Vy": 60.0
+    },
+    "I040": {
+     "TrkN": 999
+    },
+    "I080": {
+     "MON": 1,
+     "SPI": 0,
+     "MRH": 0,
+     "SRC": 0,
+     "CNF": 0
+    }
+   }
+  ]
+ },
+ {
+  "file": "cat062_max_velocity.bin",
+  "category": 62,
+  "build": [
+   {
+    "service_id": 1,
+    "track_number": 1000,
+    "time_of_day": 900.0,
+    "latitude": 40.0,
+    "longitude": -124.0,
+    "x": 300000.0,
+    "y": 300000.0,
+    "vx": 8191.75,
+    "vy": -8192.0,
+    "measured_flight_level": 600.0,
+    "barometric_altitude_fl": 600.0
+   }
+  ],
+  "decoded": [
+   {
+    "I010": {
+     "SAC": 25,
+     "SIC": 100
+    },
+    "I015": {
+     "SID": 1
+    },
+    "I070": {
+     "ToT": 900.0
+    },
+    "I105": {
+     "Lat": 39.99999761581421,
+     "Lon": -123.99999797344208
+    },
+    "I100": {
+     "X": 300000.0,
+     "Y": 300000.0
+    },
+    "I185": {
+     "Vx": 8191.75,
+     "Vy": -8192.0
+    },
+    "I040": {
+     "TrkN": 1000
+    },
+    "I080": {
+     "MON": 0,
+     "SPI": 0,
+     "MRH": 0,
+     "SRC": 0,
+     "CNF": 0
+    },
+    "I136": {
+     "MFL": 60000.0
+    },
+    "I135": {
+     "QNH": 0,
+     "CTBA": 60000.0
+    }
+   }
+  ]
+ },
+ {
+  "file": "cat062_multi_record_block.bin",
+  "category": 62,
+  "build": [
+   {
+    "service_id": 1,
+    "track_number": 11,
+    "time_of_day": 1000.0,
+    "latitude": 37.5,
+    "longitude": -122.1,
+    "x": 100.0,
+    "y": 200.0,
+    "vx": 150.0,
+    "vy": -150.0,
+    "mode_3a": "6001",
+    "measured_flight_level": 280.0,
+    "barometric_altitude_fl": 280.0,
+    "rocd_fpm": 100.0
+   },
+   {
+    "service_id": 1,
+    "track_number": 12,
+    "time_of_day": 1000.0078125,
+    "latitude": 37.6,
+    "longitude": -122.2,
+    "x": 300.0,
+    "y": 400.0,
+    "vx": -150.0,
+    "vy": 150.0,
+    "callsign": "SWA2020",
+    "measured_flight_level": 310.0,
+    "barometric_altitude_fl": 310.0,
+    "rocd_fpm": -100.0
+   }
+  ],
+  "decoded": [
+   {
+    "I010": {
+     "SAC": 25,
+     "SIC": 100
+    },
+    "I015": {
+     "SID": 1
+    },
+    "I070": {
+     "ToT": 1000.0
+    },
+    "I105": {
+     "Lat": 37.50000178813934,
+     "Lon": -122.10000157356262
+    },
+    "I100": {
+     "X": 100.0,
+     "Y": 200.0
+    },
+    "I185": {
+     "Vx": 150.0,
+     "Vy": -150.0
+    },
+    "I040": {
+     "TrkN": 11
+    },
+    "I080": {
+     "MON": 0,
+     "SPI": 0,
+     "MRH": 0,
+     "SRC": 0,
+     "CNF": 0
+    },
+    "I060": {
+     "V": 0,
+     "G": 0,
+     "CH": 0,
+     "Mode3A": "6001"
+    },
+    "I136": {
+     "MFL": 28000.0
+    },
+    "I135": {
+     "QNH": 0,
+     "CTBA": 28000.0
+    },
+    "I220": {
+     "RoC": 100.0
+    }
+   },
+   {
+    "I010": {
+     "SAC": 25,
+     "SIC": 100
+    },
+    "I015": {
+     "SID": 1
+    },
+    "I070": {
+     "ToT": 1000.0078125
+    },
+    "I105": {
+     "Lat": 37.59999990463257,
+     "Lon": -122.19999969005585
+    },
+    "I100": {
+     "X": 300.0,
+     "Y": 400.0
+    },
+    "I185": {
+     "Vx": -150.0,
+     "Vy": 150.0
+    },
+    "I040": {
+     "TrkN": 12
+    },
+    "I080": {
+     "MON": 0,
+     "SPI": 0,
+     "MRH": 0,
+     "SRC": 0,
+     "CNF": 0
+    },
+    "I245": {
+     "STI": 0,
+     "TId": "SWA2020 "
+    },
+    "I136": {
+     "MFL": 31000.0
+    },
+    "I135": {
+     "QNH": 0,
+     "CTBA": 31000.0
+    },
+    "I220": {
+     "RoC": -100.0
+    }
+   }
+  ]
+ }
+]

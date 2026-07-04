@@ -1,0 +1,4 @@
+[submodule "Stone-Soup"]
+	path = Stone-Soup
+	url = git@github.com:Alexander-Aghili/Stone-Soup.git
+	branch = main
